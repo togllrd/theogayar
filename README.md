@@ -39,31 +39,42 @@ Yes I'm also familiar with Ubuntu (as my daily for over a year), and very famili
 
 ### Tools and Software
 
-<a href="https://code.visualstudio.com/" target="_blank" rel="nofollow noopener noreferrer"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Visual_Studio_Code_1.35_icon.svg/512px-Visual_Studio_Code_1.35_icon.svg.png" alt="visual-studio-code" align="left" width="26" height="26"/> </a>
-
-<a href="https://www.jetbrains.com/idea/" target="_blank" rel="nofollow noopener noreferrer"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/IntelliJ_IDEA_Icon.svg/2048px-IntelliJ_IDEA_Icon.svg.png" alt="intellij-idea" align="left" width="26" height="26"/> </a>
-
-<a href="https://www.w3.org/html/" target="_blank" rel="nofollow noopener noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" align="left" width="26" height="26"/> </a>
-
-<a href="https://www.w3schools.com/css/" target="_blank" rel="nofollow noopener noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" align="left" width="26" height="26"/>
-
-<a href="https://www.sqlite.org/" target="_blank" rel="nofollow noopener noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" align="left" width="26" height="26"/> </a>
-
-<a href="https://www.mysql.com/" target="_blank" rel="nofollow noopener noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" align="left" width="26" height="26"/> </a>
-
-<!-- <a href="https://www.php.net" target="_blank" rel="nofollow noopener noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" align="left" width="26" height="26"/> </a> -->
-
-<a href="https://www.docker.com/" target="_blank" rel="nofollow noopener noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" align="left" width="26" height="26"/> </a>
-
-<a href="https://www.learn-c.org/" target="_blank" rel="nofollow noopener noreferrer"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/C_Programming_Language.svg/926px-C_Programming_Language.svg.png" alt="C" align="left" height="26"/> </a>
-
-<a href="https://www.java.com/en/" target="_blank" rel="nofollow noopener noreferrer"><img src="https://upload.wikimedia.org/wikipedia/en/thumb/3/30/Java_programming_language_logo.svg/656px-Java_programming_language_logo.svg.png" alt="java" align="left" height="26"/> </a>
-
-<a href="https://www.arduino.cc/" target="_blank" rel="nofollow noopener noreferrer"><img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" align="left" width="26" height="26"/> </a>
-
-<a href="https://www.python.org" target="_blank" rel="nofollow noopener noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" align="left" width="26" height="26"/> </a>
-
-<a href="https://commonmark.org/" target="_blank" rel="nofollow noopener noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Markdown-blue-solid.svg/2560px-Markdown-blue-solid.svg.png" alt="markdown" align="left" width="26"/> </a>
+<a href="https://code.visualstudio.com/" target="_blank">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="vscode" width="26" height="26"/>
+</a>
+<a href="https://www.jetbrains.com/idea/" target="_blank">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/intellij/intellij-original.svg" alt="intellij" width="26" height="26"/>
+</a>
+<a href="https://www.w3.org/html/" target="_blank">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="26" height="26"/>
+</a>
+<a href="https://www.w3schools.com/css/" target="_blank">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="26" height="26"/>
+</a>
+<a href="https://www.sqlite.org/" target="_blank">
+  <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="26" height="26"/>
+</a>
+<a href="https://www.mysql.com/" target="_blank">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="26" height="26"/>
+</a>
+<a href="https://www.docker.com/" target="_blank">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="26" height="26"/>
+</a>
+<a href="https://www.learn-c.org/" target="_blank">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="26" height="26"/>
+</a>
+<a href="https://www.java.com/en/" target="_blank">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="26" height="26"/>
+</a>
+<a href="https://www.arduino.cc/" target="_blank">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/arduino/arduino-original.svg" alt="arduino" width="26" height="26"/>
+</a>
+<a href="https://www.python.org" target="_blank">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="26" height="26"/>
+</a>
+<a href="https://commonmark.org/" target="_blank">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/markdown/markdown-original.svg" alt="markdown" width="26" height="26"/>
+</a>
 
 <br />
 <br />
