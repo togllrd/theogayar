@@ -84,9 +84,11 @@ Yes I'm also familiar with Ubuntu (as my daily for over a year), and very famili
 
 My latest adventures in making, tinkering, and coding include:
 
-- **Voron 2.4 (350mm Siboor Kit)** — Bought from someone who realized it *“wasn’t their thing”* (lucky me 😄). Refurbished, upgraded, and now happily printing ABS for hours on end.  
-- **Anet A8 → Hypercube Evo → Voron Trident** — A long evolutionary journey! Currently serving as the testbed for a custom **KIAUH** branch I’m developing.
-- **Autonomous Pool Cover Controller** — Fully automated, coded in **C**. I’ll release the code and schematics once it’s polished and ready.  
+- **Voron Stealthchanger 300 2.4** — Built out of the need for a machine capable of printing with multiple materials. This is the base for my work into KTC Easy.
+- **lgr-robotics** — A small company I'm working on, which aims to integrate real-time classification models on drone platforms.
+- **Voron 350 2.4** — Bought from someone who realized it *“wasn’t their thing”* (lucky me 😄). Refurbished, upgraded, and now happily printing ABS for hours on end.  
+- **Anet A8 → Hypercube Evo → Voron Trident 250** — A long evolutionary journey! Currently serving as the testbed for some new integrations with **KIAUH** I’m developing.
+- **Autonomous Pool Cover Controller** — Fully automated, coded in **C** & **Python**. I’ll release the code and schematics once it’s polished. I also need to look into the legal aspects of that.
 - **Company Website (WIP)** — A professional website I started during an internship. Still in progress, but shaping up nicely!
 
 ---
