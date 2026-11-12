@@ -1,98 +1,67 @@
-<!-- ![banner](https://user-images.githubusercontent.com/bannerlink.png) -->
-# Hi there! My name is Théo – aka @theogayar 👋
+# Hi, I'm Théo – aka @theogayar 👋
 
-## Developer | Maker | 3D Printing Enthusiast | Student
+### Embedded Systems Engineer · Biomedical Engineering MSc Student · Maker
 
-- I’m always learning — exploring new tools, technologies, and ideas in computer science and IT.
-- I love sharing practical tips and tricks to make coding and problem-solving easier for everyone.
-- Want to connect? Feel free to reach out — I’ll get back to you as soon as I can!! I’m always looking forward to meet with motivated people who share a passion for building and creating stuff.
+- 🎓 Embedded-systems engineering student at **Télécom SudParis**, completing an **MSc in Biomedical Engineering at École Polytechnique** (IP Paris).
+- 🦾 Working toward **bio-mechatronics**: 3D-printed prosthetics, biosignal acquisition (EEG/EMG), and real-time embedded control.
+- 🔍 **Looking for a 6-month research internship from March/April 2027** in bio-mechatronics, prosthetics, or medical-device integration, as a path to a PhD.
+- 🛠️ I build things that have to work in the real world: drones, printers, controllers, and the occasional rally car.
+- 📫 Reach me at [theo.gaillard@polytechnique.edu](mailto:theo.gaillard@polytechnique.edu) or on [LinkedIn](https://www.linkedin.com/in/gaillardtheo/).
 
-<!-- ### Connect with me: mail or other to add in the future -->
+---
 
-### Linux distributions
+### What I'm working on 📦
 
-I manage instances on multiple distros. So far, my favorites are the following :
+- **[KIAUH](https://github.com/dw-0/kiauh)**: contributor and extension maintainer. I made [KAMP](https://github.com/kyleisah/Klipper-Adaptive-Meshing-Purging) and [TMC Autotune](https://github.com/andrewmcgr/klipper_tmc_autotune) wrappers for use through KIAUH. Next up:
+  - a wrapper for [Klipper LED Effect](https://github.com/julianschill/klipper-led_effect) for which I'd like to include interactive examples/an effect builder.
+  - a [KIAUH-native way to flash and update CAN bus toolheads](https://github.com/dw-0/kiauh/pull/741), so toolchanger users can keep every head up to date from one menu
+- **Corvus Systems**: co-founder and technical lead of a low-cost autonomous UAV platform. It won the Autonomous Challenge at the Drone Defense Hackathon (Nov. 2025), and its navigation core is the visual-inertial odometry pipeline from our prize-winning Projet Cassiopée with .
+- **Multi-material Voron printers**: a fleet of Vorons, including a StealthChanger toolchanger that prints rigid composite parts with embedded TPU damping in a single job. It's the base for my work on **KTC Easy**.
+- **EEG for Alzheimer's detection**: compared entropy and connectivity features on clinical EEG (Python, scikit-learn). Report available on request.
 
-<a href="https://www.fedoraproject.org/" target="_blank" rel="nofollow noopener noreferrer"><img src="https://upload.wikimedia.org/wikipedia/commons/4/41/Fedora_icon_%282021%29.svg" alt="fedora" align="left" width="70" height="70"/> </a>
+### Past builds 🔧
 
-<!-- <a href="https://kubuntu.org/" target="_blank" rel="nofollow noopener noreferrer"><img src="https://res.cloudinary.com/canonical/image/fetch/f_svg,q_auto,fl_sanitize,w_968/https%3A%2F%2Fassets.ubuntu.com%2Fv1%2Fd92401b4-kubuntu-logo.svg" alt="kubuntu" align="left" width="70" height="70"/> </a> -->
+- **Autonomous Pool-Cover Controller**: ESP32 retrofit with relay interlocks and a simple interface for elderly owners, in daily use since 2024. Code and schematics coming once they're polished.
+- **1993 Clio Rally-Raid**: added oil-level, oil-temperature, and RPM monitoring with a custom wiring harness for a 9,000+ km rally (Paris – Czech Republic – Bosnia – Paris).
+- **Printer evolution**: Anet A8 → Hypercube Evo → Voron Trident, now the testbed for my KIAUH integrations.
+- **Audio repair**: component-level restoration of vintage studio gear and a full sound and lighting rig for my school's audio association.
 
-<a href="https://https://www.debian.org" target="_blank" rel="nofollow noopener noreferrer"><img src="https://www.debian.org/logos/hexagonal.png" alt="debian" align="left" height="75"/> </a>
+---
 
-<a href="https://dietpi.com/" target="_blank" rel="nofollow noopener noreferrer"><img src="https://dietpi.com/images/dietpi-logo_inverted_1080x1080.png" alt="dietpi" align="left" height="75"/> </a>
+### Tech I use
 
-<a href="https://www.truenas.com/" target="_blank" rel="nofollow noopener noreferrer"><img src="https://avatars.githubusercontent.com/u/53482242?s=280&v=4" alt="truenas" align="left" height="75"/> </a>
+**Embedded & control**
 
-<br />
-<br />
-<br />
-<br />
+![C](https://img.shields.io/badge/C-00599C?logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)
+![STM32](https://img.shields.io/badge/STM32-03234B?logo=stmicroelectronics&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?logo=espressif&logoColor=white)
+![NVIDIA Jetson](https://img.shields.io/badge/NVIDIA_Jetson-76B900?logo=nvidia&logoColor=white)
+![FreeRTOS](https://img.shields.io/badge/FreeRTOS-2E8B57)
+![Zephyr](https://img.shields.io/badge/Zephyr-7929D2)
+![ArduPilot](https://img.shields.io/badge/ArduPilot-1F6FB2)
 
-Yes I'm also familiar with Ubuntu (as my daily for over a year), and very familiar with Windows, as I used it since being allowed to touch a computer. However, I removed them from my machines following recent developments in their respective distributor's privacy policies.
+**Hardware & prototyping**
+
+![Fusion 360](https://img.shields.io/badge/Fusion_360-F58220?logo=autodesk&logoColor=white)
+![KiCad](https://img.shields.io/badge/KiCad-314CB0?logo=kicad&logoColor=white)
+![Klipper](https://img.shields.io/badge/Klipper-B12F35)
+
+**Software & signals**
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+
+**Infrastructure:** I run a multi-site homelab and client networks on Fedora, Debian, DietPi, and TrueNAS, with WireGuard and Omada.
+
+---
 
 ### Languages
 
-- 🇫🇷 **French** — Native & proud 🥖  
-- 🇺🇸 **English (US)** — Fluent, used everyday
-- 🇩🇪 **German** — Just enough to order a beer
-
-### Tools and Software
-
-<a href="https://code.visualstudio.com/" target="_blank">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="vscode" width="30" height="30"/>
-</a>&nbsp;&nbsp;
-<a href="https://www.jetbrains.com/idea/" target="_blank">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/intellij/intellij-original.svg" alt="intellij" width="30" height="30"/>
-</a>&nbsp;&nbsp;
-<a href="https://www.w3.org/html/" target="_blank">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="30" height="30"/>
-</a>&nbsp;&nbsp;
-<a href="https://www.w3schools.com/css/" target="_blank">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="30" height="30"/>
-</a>&nbsp;&nbsp;
-<a href="https://www.sqlite.org/" target="_blank">
-  <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="30" height="30"/>
-</a>&nbsp;&nbsp;
-<a href="https://www.mysql.com/" target="_blank">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="30" height="30"/>
-</a>&nbsp;&nbsp;
-<a href="https://www.docker.com/" target="_blank">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="30" height="30"/>
-</a>&nbsp;&nbsp;
-<a href="https://www.learn-c.org/" target="_blank">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="30" height="30"/>
-</a>&nbsp;&nbsp;
-<a href="https://www.java.com/en/" target="_blank">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="30" height="30"/>
-</a>&nbsp;&nbsp;
-<a href="https://www.arduino.cc/" target="_blank">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/arduino/arduino-original.svg" alt="arduino" width="30" height="30"/>
-</a>&nbsp;&nbsp;
-<a href="https://www.python.org" target="_blank">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="30" height="30"/>
-</a>&nbsp;&nbsp;
-<a href="https://commonmark.org/" target="_blank">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/markdown/markdown-original.svg" alt="markdown" width="30" height="30"/>
-</a>
-
-<br />
-<br />
-
----
-
-### Latest Projects 📦
-
-My latest adventures in making, tinkering, and coding include:
-
-- **Voron Stealthchanger 300 2.4** — Built out of the need for a machine capable of printing with multiple materials. This is the base for my work into KTC Easy.
-- **lgr-robotics** — A small company I'm working on, which aims to integrate real-time classification models on drone platforms.
-- **Voron 350 2.4** — Bought from someone who realized it *“wasn’t their thing”* (lucky me 😄). Refurbished, upgraded, and now happily printing ABS for hours on end.  
-- **Anet A8 → Hypercube Evo → Voron Trident 250** — A long evolutionary journey! Currently serving as the testbed for some new integrations with **KIAUH** I’m developing.
-- **Autonomous Pool Cover Controller** — Fully automated, coded in **C** & **Python**. I’ll release the code and schematics once it’s polished. I also need to look into the legal aspects of that.
-- **Company Website (WIP)** — A professional website I started during an internship. Still in progress, but shaping up nicely!
-
----
-
-### Become a Sponsor or Supporter? ❤️
-
-One day I might be confident enough to add a shiny “Sponsor” button here. Until then, I’m collecting experience points and debugging life.
+- 🇫🇷 **French**: native & proud 🥖
+- 🇺🇸 **English**: bilingual (TOEIC 990/990)
+- 🇩🇪 **German**: just enough to order a beer
