@@ -1,4 +1,4 @@
-# Hi, I'm Théo – aka @theogayar 👋
+# Hi, I'm Théo – aka @togllrd 👋
 
 ### Embedded Systems Engineer · Biomedical Engineering MSc Student · Maker
 
